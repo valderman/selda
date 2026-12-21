@@ -30,7 +30,7 @@ library
     , selda             >=0.5  && <0.6
     , selda-json        >=0.1  && <0.2
     , text              >=1.0  && <2.2
-    , postgresql-binary >=0.12 && <0.15
+    , postgresql-binary >=0.12 && <0.16
     , postgresql-libpq  >=0.9  && <0.12
     , time              >=1.5  && <1.17
     , uuid-types        >=1.0  && <1.1
